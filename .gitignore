@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+apps/web/node_modules
+
+# build output
+apps/web/.next
+apps/web/out
+apps/web/coverage
+apps/web/drizzle
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# env files (never commit real secrets; keep .env.example as template)
+.env
+.env.*
+!.env.example
+
+# python worker
+workers/ingest/.venv
+__pycache__/
+*.py[cod]
+.pytest_cache/
+workers/ingest/output
+
+# agent/session logs
+__Avenue/
+
+# os
+.DS_Store

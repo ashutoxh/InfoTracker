@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "infotracker-ingest"
+version = "0.1.0"
+description = "Accuracy-first ingest worker for InfoTracker"
+requires-python = ">=3.11"
+dependencies = [
+  "beautifulsoup4>=4.12.0",
+  "pydantic>=2.7.0",
+  "requests>=2.32.0"
+]
+
+[project.scripts]
+infotracker-ingest = "infotracker_ingest.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/infotracker_ingest"]
+
